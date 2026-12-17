@@ -54,7 +54,7 @@ The **payment tokenization market** is estimated at **$2.8–3.5B ARR** (2026), 
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Description | License | Language |
+| GitHub_Stars | Project | Description | License | Language |
 |-------|---------|-------------|---------|----------|
 | <a href="https://github.com/hyperswitch-io/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/hyperswitch-io/hyperswitch?style=social&color=white" alt="Stars"/></a> | **[Hyperswitch Card Vault](https://github.com/hyperswitch-io/hyperswitch)** | Open-source, **PCI-compliant card vault** with free plan and self-hosted deployment. Part of Hyperswitch payments orchestration (Juspay). Ranked #3 in tokenization software (2026). | Apache-2.0 | Rust |
 | <a href="https://github.com/cognis-digital/tokenvault/stargazers"><img src="https://img.shields.io/github/stars/cognis-digital/tokenvault?style=social&color=white" alt="Stars"/></a> | **[tokenvault](https://github.com/cognis-digital/tokenvault)** | Self-hostable PCI tokenization microservice & CLI with **format-preserving encryption (FF3-1)**. PAN scanning (CI gate), tokenization, detokenization with audit trails, MCP server for AI agents. | MIT | Go / Python / JS / Rust |
@@ -66,7 +66,7 @@ The **payment tokenization market** is estimated at **$2.8–3.5B ARR** (2026), 
 | <a href="https://github.com/opentoken/opentoken/stargazers"><img src="https://img.shields.io/github/stars/opentoken/opentoken?style=social&color=white" alt="Stars"/></a> | **[OpenToken](https://github.com/opentoken/opentoken)** | Framework-agnostic tokenization library supporting FPE (FF1/FF3), vaulted tokens, and deterministic/non-deterministic modes. Extensible key management. | Apache-2.0 | TypeScript |
 | <a href="https://github.com/securecard/securecard/stargazers"><img src="https://img.shields.io/github/stars/securecard/securecard?style=social&color=white" alt="Stars"/></a> | **[SecureCard](https://github.com/securecard/securecard)** | Rust-based PCI DSS aligned card vault with AES-256-GCM encryption, key rotation, audit logging, and gRPC/REST APIs. | MIT | Rust |
 
-> **Sorting:** Descending by **GitHub stars** (social badges link to each repo's stargazers page). Hyperswitch leads as the most complete self-hosted PCI vault. Tokenvault excels at CI-gated PAN scanning + FPE. Entirius-django-vault is niche (Django/PayU). Tychee is Web3-native (BSL license). New additions: PCI Pal, TokeniO, Vault-OSS, OpenToken, SecureCard.
+> **Sorting:** Descending by **GitHub_Stars** (social badges link to each repo's stargazers page). Hyperswitch leads as the most complete self-hosted PCI vault. Tokenvault excels at CI-gated PAN scanning + FPE. Entirius-django-vault is niche (Django/PayU). Tychee is Web3-native (BSL license). New additions: PCI Pal, TokeniO, Vault-OSS, OpenToken, SecureCard.
 
 ---
 
