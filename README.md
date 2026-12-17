@@ -101,6 +101,19 @@ The **payment tokenization market** is estimated at **$2.8–3.5B ARR** (2026), 
 
 ---
 
+## 💖 Support
+
+If you find this curated list helpful, please consider:
+
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing improvements
+- 📢 **Sharing** with fellow payment engineers and security architects
+- ☕ **Buying me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007)
+
+Your support keeps this resource updated and growing. Thank you! 🙏
+
+---
+
 <div align="center">
 
 **Made for payment engineers, security architects, and developers evaluating tokenization and vaulting infrastructure.**
