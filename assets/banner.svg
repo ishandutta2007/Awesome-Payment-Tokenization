@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300">
+  <defs>
+    <!-- Gradient for background -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0d1117;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#161b22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0d1117;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for title -->
+    <linearGradient id="titleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Gradient for subtitle -->
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#8b949e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6e7681;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing particles -->
+    <linearGradient id="particleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#58a6ff;stop-opacity:0.6" />
+      <stop offset="50%" style="stop-color:#a371f7;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#f78166;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    
+    <!-- Soft glow for background elements -->
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated geometric grid background -->
+  <g opacity="0.03">
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#58a6ff" stroke-width="0.5"/>
+    </pattern>
+    <rect width="1200" height="300" fill="url(#grid)">
+      <animate attributeName="x" from="0" to="-40" dur="20s" repeatCount="indefinite" />
+    </rect>
+  </g>
+  
+  <!-- Floating animated particles/orbs -->
+  <g filter="url(#softGlow)">
+    <!-- Orb 1 -->
+    <circle cx="150" cy="80" r="60" fill="url(#particleGradient)" opacity="0.15">
+      <animate attributeName="cy" values="80;60;80" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="60;70;60" dur="6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+    
+    <!-- Orb 2 -->
+    <circle cx="400" cy="200" r="80" fill="url(#particleGradient)" opacity="0.12">
+      <animate attributeName="cx" values="400;420;400" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="80;90;80" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+    
+    <!-- Orb 3 -->
+    <circle cx="800" cy="60" r="50" fill="url(#particleGradient)" opacity="0.15">
+      <animate attributeName="cy" values="60;80;60" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="50;55;50" dur="5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+    
+    <!-- Orb 4 -->
+    <circle cx="1000" cy="180" r="70" fill="url(#particleGradient)" opacity="0.1">
+      <animate attributeName="cx" values="1000;980;1000" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="70;75;70" dur="8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+    
+    <!-- Orb 5 -->
+    <circle cx="600" cy="240" r="45" fill="url(#particleGradient)" opacity="0.18">
+      <animate attributeName="cy" values="240;220;240" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      <animate attributeName="r" values="45;50;45" dur="5.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+    </circle>
+  </g>
+  
+  <!-- Animated token flow lines -->
+  <g stroke="url(#particleGradient)" stroke-width="1.5" fill="none" opacity="0.2" filter="url(#softGlow)">
+    <path d="M 50,150 Q 200,100 350,150 T 650,150 T 950,150 T 1150,150">
+      <animate attributeName="stroke-dashoffset" from="0" to="-200" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.1;0.3;0.1" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50,200 Q 200,250 350,200 T 650,200 T 950,200 T 1150,200" stroke-dasharray="10,20">
+      <animate attributeName="stroke-dashoffset" from="0" to="200" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.15;0.25;0.15" dur="5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 50,100 Q 200,50 350,100 T 650,100 T 950,100 T 1150,100" stroke-dasharray="15,15">
+      <animate attributeName="stroke-dashoffset" from="0" to="-150" dur="3.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.08;0.2;0.08" dur="3.5s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  
+  <!-- Floating token cards animation -->
+  <g>
+    <!-- Card 1 -->
+    <g filter="url(#softGlow)">
+      <rect x="100" y="130" width="80" height="50" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.4">
+        <animate attributeName="y" values="130;120;130" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+        <animate attributeName="opacity" values="0.3;0.5;0.3" dur="4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="115" y="142" width="20" height="6" rx="2" fill="#58a6ff" opacity="0.6">
+        <animate attributeName="y" values="142;132;142" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="115" y="152" width="35" height="4" rx="2" fill="#8b949e" opacity="0.4">
+        <animate attributeName="y" values="152;142;152" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="115" y="158" width="25" height="4" rx="2" fill="#8b949e" opacity="0.3">
+        <animate attributeName="y" values="158;148;158" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+    </g>
+    
+    <!-- Card 2 -->
+    <g filter="url(#softGlow)">
+      <rect x="900" y="80" width="80" height="50" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.4">
+        <animate attributeName="y" values="80;70;80" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+        <animate attributeName="opacity" values="0.3;0.5;0.3" dur="4.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="915" y="92" width="20" height="6" rx="2" fill="#a371f7" opacity="0.6">
+        <animate attributeName="y" values="92;82;92" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="915" y="102" width="35" height="4" rx="2" fill="#8b949e" opacity="0.4">
+        <animate attributeName="y" values="102;92;102" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="915" y="108" width="25" height="4" rx="2" fill="#8b949e" opacity="0.3">
+        <animate attributeName="y" values="108;98;108" dur="4.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+    </g>
+    
+    <!-- Card 3 -->
+    <g filter="url(#softGlow)">
+      <rect x="550" y="180" width="80" height="50" rx="8" fill="#21262d" stroke="#30363d" stroke-width="1" opacity="0.4">
+        <animate attributeName="y" values="180;170;180" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+        <animate attributeName="opacity" values="0.3;0.5;0.3" dur="3.5s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="565" y="192" width="20" height="6" rx="2" fill="#f78166" opacity="0.6">
+        <animate attributeName="y" values="192;182;192" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="565" y="202" width="35" height="4" rx="2" fill="#8b949e" opacity="0.4">
+        <animate attributeName="y" values="202;192;202" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+      <rect x="565" y="208" width="25" height="4" rx="2" fill="#8b949e" opacity="0.3">
+        <animate attributeName="y" values="208;198;208" dur="3.5s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.6 1;0.4 0 0.6 1"/>
+      </rect>
+    </g>
+  </g>
+  
+  <!-- Title and Subtitle - Foreground (highest z-index) -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <!-- Title -->
+    <text x="600" y="115" text-anchor="middle" font-size="48" font-weight="700" fill="url(#titleGradient)" filter="url(#glow)">
+      Awesome Payment Tokenization
+    </text>
+    
+    <!-- Subtitle -->
+    <text x="600" y="165" text-anchor="middle" font-size="20" font-weight="400" fill="url(#subtitleGradient)">
+      Curated SaaS &amp; Open-Source Solutions for Network Tokens, Card Vaulting &amp; PCI-Compliant Tokenization
+    </text>
+    
+    <!-- Badge row -->
+    <g transform="translate(300, 200)">
+      <!-- Badge 1 -->
+      <rect x="0" y="0" width="160" height="28" rx="14" fill="#1f6feb" opacity="0.9" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite"/>
+      </rect>
+      <text x="80" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">🔒 Network Tokens</text>
+      
+      <!-- Badge 2 -->
+      <rect x="180" y="0" width="140" height="28" rx="14" fill="#a371f7" opacity="0.9" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="0.5s"/>
+      </rect>
+      <text x="250" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">🏦 Card Vaulting</text>
+      
+      <!-- Badge 3 -->
+      <rect x="340" y="0" width="140" height="28" rx="14" fill="#f78166" opacity="0.9" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="1s"/>
+      </rect>
+      <text x="410" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">✅ PCI Compliant</text>
+      
+      <!-- Badge 4 -->
+      <rect x="500" y="0" width="120" height="28" rx="14" fill="#3fb950" opacity="0.9" filter="url(#glow)">
+        <animate attributeName="opacity" values="0.8;1;0.8" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+      </rect>
+      <text x="560" y="19" text-anchor="middle" font-size="12" font-weight="600" fill="#ffffff">📦 Open Source</text>
+    </g>
+  </g>
+  
+  <!-- Bottom accent line with animation -->
+  <line x1="300" y1="260" x2="900" y2="260" stroke="url(#titleGradient)" stroke-width="2" opacity="0.6">
+    <animate attributeName="stroke-dashoffset" from="-600" to="600" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.4;0.8;0.4" dur="8s" repeatCount="indefinite"/>
+  </line>
+  
+  <!-- Corner decorative elements -->
+  <g opacity="0.15" filter="url(#softGlow)">
+    <!-- Top left -->
+    <path d="M 50,50 L 150,50 M 50,50 L 50,150" stroke="#58a6ff" stroke-width="2" fill="none">
+      <animate attributeName="stroke-dasharray" values="100,200;200,100;100,200" dur="4s" repeatCount="indefinite"/>
+    </path>
+    <!-- Top right -->
+    <path d="M 1150,50 L 1050,50 M 1150,50 L 1150,150" stroke="#a371f7" stroke-width="2" fill="none">
+      <animate attributeName="stroke-dasharray" values="100,200;200,100;100,200" dur="4s" repeatCount="indefinite" begin="1s"/>
+    </path>
+    <!-- Bottom left -->
+    <path d="M 50,250 L 150,250 M 50,250 L 50,150" stroke="#f78166" stroke-width="2" fill="none">
+      <animate attributeName="stroke-dasharray" values="100,200;200,100;100,200" dur="4s" repeatCount="indefinite" begin="2s"/>
+    </path>
+    <!-- Bottom right -->
+    <path d="M 1150,250 L 1050,250 M 1150,250 L 1150,150" stroke="#3fb950" stroke-width="2" fill="none">
+      <animate attributeName="stroke-dasharray" values="100,200;200,100;100,200" dur="4s" repeatCount="indefinite" begin="3s"/>
+    </path>
+  </g>
+</svg>
